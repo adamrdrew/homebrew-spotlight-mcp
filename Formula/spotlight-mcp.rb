@@ -3,7 +3,7 @@ class SpotlightMcp < Formula
   homepage "https://github.com/adamrdrew/spotlight-mcp"
   url "https://github.com/adamrdrew/spotlight-mcp/releases/download/v0.1.2/spotlight-mcp-v0.1.2-universal.tar.gz"
   sha256 "1acbe209bad93d9507eb0c26167df73a3a2568d2f7be658ad19d6eb9f88ec3ac"
-  license "MIT"
+  license "GPL-3.0"
 
   depends_on :macos
 
